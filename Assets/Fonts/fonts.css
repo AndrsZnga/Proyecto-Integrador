@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "Panchang";
+  src: url(/Assets/Fonts/Panchang-Regular.otf) format("opentype");
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "Panchang";
+  src: url(/Assets/Fonts/Panchang-Medium.otf) format("opentype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Panchang";
+  src: url(/Assets/Fonts/Panchang-Bold.otf) format("opentype");
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "Panchang";
+  src: url(/Assets/Fonts/Panchang-Extrabold.otf) format("opentype");
+  font-weight: 900;
+}

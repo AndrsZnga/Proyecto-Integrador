@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+:root {
+  --primary-color: #2B5AAD;
+  --secondary-color: #F3EDE0;
+  --tertiary-color: #182B4A;
+  --primary-accent-color: #D1C33A;
+  --secondary-accent-color: #BDCFEE;
+  --support-color: #FBF8F1;
+  --font-primary: 'Panchang';
+}
+
+body {
+  padding: 0;
+  font-family: 'Panchang';
+  color: var(--tertiary-color);
+  background-color: var(--support-color);
+  box-sizing: border-box;
+  height: 100dvh; 
+}
+
+section {
+  margin-top: 100px;
+}
+
+section h2 {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  color: var(--primary-color);
+  }
+
+.registro {
+  justify-content: center;
+  align-items: center;
+  margin-top: 200px;
+
+  p {
+    display: flex;
+  justify-content: center;
+  margin: 20px;
+  text-align: center;
+  color: var(--tertiary-color);
+  font-size: 12px;
+  }
+}
+
+  
+
+form {
+  width: 500px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: var(--secondary-color);
+  border-radius: 10px;
+  padding: 20px;
+  font-family: var(--font-family);
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  margin-top: 15px;
+  font-weight: 700;
+  color: var(--text-color-light);
+}
+
+input {
+  font-size: 16px;
+  width: 100%;
+  padding: 7px;
+  font-family: var(--font-family);
+}
+
+textarea {
+  font-family: var(--font-family);
+  font-size: 16px;
+  width: 100%;
+  resize: none;
+}
+
+.button {
+  background-color: var(--secondary-accent-color);
+  color: var(--text-color-light);
+  margin: 20px 0 0;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-family: var(--font-family);
+  &:hover {
+    background-color: var(--primary-accent-color);
+    transition: .25s ease;
+  }
+}
